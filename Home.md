@@ -15,7 +15,7 @@ Fork: See [Github Guide](https://help.github.com/articles/fork-a-repo/)
 
 ### Do development!
 
-### Set up [NPM Link](https://docs.npmjs.com/cli/link)
+### Set up [NPM Link](http://www.deadcoderising.com/how-to-smoothly-develop-node-modules-locally-using-npm-link/)
 `npm link`
 
 ### Start it up!
